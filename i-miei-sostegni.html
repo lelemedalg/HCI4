@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="color-scheme" content="light">
+<title>I miei sostegni · Funds TOgether</title>
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<script>document.documentElement.classList.add("js")</script>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="miei" data-title-en="My pledges · Funds TOgether">
+<div class="page-veil" aria-hidden="true"><span class="veil-brand"><span class="veil-mark"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-4.6-9.2-9.1C1.3 8.7 3 5.5 6.2 5.1c1.9-.2 3.6.7 4.6 2.2l1.2 1.6 1.2-1.6c1-1.5 2.7-2.4 4.6-2.2 3.2.4 4.9 3.6 3.4 6.8C19 16.4 12 21 12 21z"/></svg></span><span class="veil-name">Funds TOgether</span></span></div>
+<a class="skip-link" href="#contenuto"><span data-en="Skip to content">Salta al contenuto</span></a>
+<header class="site" id="site-header">
+  <div class="container hbar">
+    <a class="brand" href="index.html" aria-label="Funds TOgether, vai alla home" data-en-aria-label="Funds TOgether, go to home">
+      <span class="brand-mark" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-4.6-9.2-9.1C1.3 8.7 3 5.5 6.2 5.1c1.9-.2 3.6.7 4.6 2.2l1.2 1.6 1.2-1.6c1-1.5 2.7-2.4 4.6-2.2 3.2.4 4.9 3.6 3.4 6.8C19 16.4 12 21 12 21z"/></svg></span>
+      <span class="brand-name">Funds TOgether</span>
+    </a>
+    <nav class="nav-desktop" aria-label="Navigazione principale" data-en-aria-label="Main navigation"><a href="campagne.html"><span data-en="Projects">Progetti</span></a><a href="iniziativa.html"><span data-en="The initiative">L'iniziativa</span></a><a href="come-funziona.html"><span data-en="How it works">Come funziona</span></a><a href="proponi.html"><span data-en="Propose a project">Proponi un progetto</span></a><a href="faq.html"><span data-en="Help">Aiuto</span></a></nav>
+    <div class="hutil">
+      <button type="button" class="menu-btn" id="more-btn" aria-haspopup="dialog" aria-expanded="false" aria-controls="sheet"><svg class="burger" width="20" height="20" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path class="b1" d="M3 5h14"/><path class="b2" d="M3 10h14"/><path class="b3" d="M3 15h14"/></svg><span><span data-en="Menu">Menu</span></span></button>
+      <a class="my" href="i-miei-sostegni.html"><span data-en="My pledges">I miei sostegni</span></a>
+      <div class="lang" role="group" aria-label="Lingua" data-en-aria-label="Language">
+        <button type="button" data-lang="it" aria-pressed="true" lang="it" aria-label="IT – Italiano" data-en-aria-label="IT – Italian">IT</button>
+        <button type="button" data-lang="en" aria-pressed="false" lang="en" aria-label="EN – Inglese" data-en-aria-label="EN – English">EN</button>
+      </div>
+    </div>
+  </div>
+</header>
+
+
+<main id="contenuto" tabindex="-1">
+
+<nav class="breadcrumb container" aria-label="Percorso" data-en-aria-label="Breadcrumb"><ol><li><a href="index.html"><span data-en="Home">Home</span></a></li><li aria-current="page"><span data-en="My pledges">I miei sostegni</span></li></ol></nav>
+<div class="container page-head">
+  <h1><span data-en="My pledges">I miei sostegni</span></h1>
+  <p class="lead"><span data-en="Find the projects you supported, check how they are going and read the results. No account needed: pledges made from this browser appear here.">Ritrova i progetti che hai sostenuto, controlla come procedono e leggi i risultati. Non serve un account: i sostegni fatti da questo browser compaiono qui.</span></p>
+</div>
+<div class="container">
+  <div class="grid grid-2 lookup-row">
+    <form class="card" id="lookup" novalidate>
+      <h2 style="font-size:1.2rem"><span data-en="Find a pledge with its code">Ritrova un sostegno con il codice</span></h2>
+      <div class="field" id="f-code"><label for="code"><span data-en="Pledge code">Codice del sostegno</span></label><input type="text" id="code" autocomplete="off" aria-describedby="h-code err-code"><span class="hint" id="h-code"><span data-en="You find it in the emailed receipt. Example: FT-2026-0412">Lo trovi nella ricevuta via email. Esempio: FT-2026-0412</span></span><span class="error-msg" id="err-code" role="alert"></span></div>
+      <button class="btn" type="submit"><span data-en="Search">Cerca</span></button>
+      <p class="lookup-ok" id="lookup-ok" role="status" aria-live="polite"></p>
+    </form>
+    <div id="empty-state" class="card lookup-help" hidden>
+      <h2 style="font-size:1.2rem"><span data-en="There are no pledges on this browser yet">Non ci sono ancora sostegni su questo browser</span></h2>
+      <p><span data-en="If you supported a project from another device, enter the code you find in the receipt: the pledge will appear right below. Otherwise &lt;a href=&quot;campagne.html&quot;&gt;browse the projects&lt;/a&gt;.">Se hai sostenuto un progetto da un altro dispositivo, inserisci il codice che trovi nella ricevuta: il sostegno comparirà qui sotto. Altrimenti <a href="campagne.html">scopri i progetti</a>.</span></p>
+    </div>
+  </div>
+
+  <div id="list" class="my-list" tabindex="-1"></div>
+
+  <details class="demo-box demo-proto">
+    <summary><span data-en="Only for testing the prototype: sample data">Solo per provare il prototipo: dati di esempio</span></summary>
+    <p class="small"><span data-en="This sample profile shows how the page looks for someone who has already supported several projects (some open, some closed). It is not a real user and it is not part of the real site.">Questo profilo di esempio mostra come appare la pagina per chi ha già sostenuto più progetti (alcuni in corso, altri conclusi). Non è un utente reale e non fa parte del sito vero.</span></p>
+    <div class="actions"><button type="button" class="btn btn-secondary" id="load-demo"><span data-en="Load sample pledges">Carica i sostegni di esempio</span></button><button type="button" class="btn btn-ghost" id="clear-all"><span data-en="Delete saved pledges">Cancella i sostegni salvati</span></button></div>
+  </details>
+</div>
+</main>
+<footer class="site">
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <h2 class="foot-name">Funds TOgether</h2>
+        <p><span data-en="Crowdfunding for research at the University of Turin: pick a project, support it, follow the results.">Il crowdfunding per la ricerca dell'Università di Torino: scegli un progetto, sostienilo, segui i risultati.</span></p>
+      </div>
+      <div>
+        <h2><span data-en="Support">Sostenere</span></h2>
+        <ul>
+          <li><a href="campagne.html"><span data-en="Projects">Progetti</span></a></li>
+          <li><a href="come-funziona.html#sostenere"><span data-en="How to support">Come sostenere</span></a></li>
+          <li><a href="regole.html"><span data-en="Rules and conditions">Regole e condizioni</span></a></li>
+          <li><a href="i-miei-sostegni.html"><span data-en="My pledges">I miei sostegni</span></a></li>
+        </ul>
+      </div>
+      <div>
+        <h2><span data-en="For researchers">Per i ricercatori</span></h2>
+        <ul>
+          <li><a href="proponi.html"><span data-en="Propose a project">Proponi un progetto</span></a></li>
+          <li><a href="candidatura.html"><span data-en="Application">Candidatura</span></a></li>
+          <li><a href="come-funziona.html#proporre"><span data-en="How to take part">Come si partecipa</span></a></li>
+        </ul>
+      </div>
+      <div>
+        <h2><span data-en="Help">Aiuto</span></h2>
+        <ul>
+          <li><a href="faq.html"><span data-en="FAQ">Domande frequenti</span></a></li>
+          <li><a href="contatti.html"><span data-en="Contact">Contatti</span></a></li>
+          <li><a href="iniziativa.html"><span data-en="The initiative">L'iniziativa</span></a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</footer>
+<div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="sheet-t">
+  <div class="sheet-backdrop" data-sheet-close></div>
+  <div class="sheet-panel">
+    <div class="sheet-head"><h2 id="sheet-t">Menu</h2><div class="lang" role="group" aria-label="Lingua" data-en-aria-label="Language">
+        <button type="button" data-lang="it" aria-pressed="true" lang="it" aria-label="IT – Italiano" data-en-aria-label="IT – Italian">IT</button>
+        <button type="button" data-lang="en" aria-pressed="false" lang="en" aria-label="EN – Inglese" data-en-aria-label="EN – English">EN</button>
+      </div><button type="button" class="sheet-close" data-sheet-close aria-label="Chiudi il menu" data-en-aria-label="Close the menu"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+    <nav aria-label="Menu completo" data-en-aria-label="Full menu"><div class="sheet-group" style="--i:0"><h3><span data-en="Support">Sostenere</span></h3><ul><li><a href="campagne.html"><span data-en="Projects">Progetti</span></a></li><li><a href="come-funziona.html"><span data-en="How it works">Come funziona</span></a></li><li><a href="i-miei-sostegni.html" aria-current="page"><span data-en="My pledges">I miei sostegni</span></a></li></ul></div><div class="sheet-group" style="--i:1"><h3><span data-en="Propose a project">Proporre un progetto</span></h3><ul><li><a href="proponi.html"><span data-en="Requirements, dates and costs">Requisiti, date e costi</span></a></li><li><a href="candidatura.html"><span data-en="Start the application">Avvia la candidatura</span></a></li></ul></div><div class="sheet-group" style="--i:2"><h3><span data-en="Information">Informazioni</span></h3><ul><li><a href="iniziativa.html"><span data-en="The initiative">L'iniziativa</span></a></li><li><a href="faq.html"><span data-en="Help and FAQ">Aiuto e domande frequenti</span></a></li><li><a href="regole.html"><span data-en="Rules and conditions">Regole e condizioni</span></a></li><li><a href="contatti.html"><span data-en="Contact">Contatti</span></a></li></ul></div></nav>
+  </div>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="assets/data.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>

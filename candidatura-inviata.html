@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="color-scheme" content="light">
+<title>Candidatura ricevuta · Funds TOgether</title>
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<script>document.documentElement.classList.add("js")</script>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="candidatura-inviata" data-title-en="Application received · Funds TOgether">
+<div class="page-veil" aria-hidden="true"><span class="veil-brand"><span class="veil-mark"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-4.6-9.2-9.1C1.3 8.7 3 5.5 6.2 5.1c1.9-.2 3.6.7 4.6 2.2l1.2 1.6 1.2-1.6c1-1.5 2.7-2.4 4.6-2.2 3.2.4 4.9 3.6 3.4 6.8C19 16.4 12 21 12 21z"/></svg></span><span class="veil-name">Funds TOgether</span></span></div>
+<a class="skip-link" href="#contenuto"><span data-en="Skip to content">Salta al contenuto</span></a>
+<header class="site" id="site-header">
+  <div class="container hbar">
+    <a class="brand" href="index.html" aria-label="Funds TOgether, vai alla home" data-en-aria-label="Funds TOgether, go to home">
+      <span class="brand-mark" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-4.6-9.2-9.1C1.3 8.7 3 5.5 6.2 5.1c1.9-.2 3.6.7 4.6 2.2l1.2 1.6 1.2-1.6c1-1.5 2.7-2.4 4.6-2.2 3.2.4 4.9 3.6 3.4 6.8C19 16.4 12 21 12 21z"/></svg></span>
+      <span class="brand-name">Funds TOgether</span>
+    </a>
+    <nav class="nav-desktop" aria-label="Navigazione principale" data-en-aria-label="Main navigation"><a href="campagne.html"><span data-en="Projects">Progetti</span></a><a href="iniziativa.html"><span data-en="The initiative">L'iniziativa</span></a><a href="come-funziona.html"><span data-en="How it works">Come funziona</span></a><a href="proponi.html" aria-current="page"><span data-en="Propose a project">Proponi un progetto</span></a><a href="faq.html"><span data-en="Help">Aiuto</span></a></nav>
+    <div class="hutil">
+      <button type="button" class="menu-btn" id="more-btn" aria-haspopup="dialog" aria-expanded="false" aria-controls="sheet"><svg class="burger" width="20" height="20" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path class="b1" d="M3 5h14"/><path class="b2" d="M3 10h14"/><path class="b3" d="M3 15h14"/></svg><span><span data-en="Menu">Menu</span></span></button>
+      <a class="my" href="i-miei-sostegni.html"><span data-en="My pledges">I miei sostegni</span></a>
+      <div class="lang" role="group" aria-label="Lingua" data-en-aria-label="Language">
+        <button type="button" data-lang="it" aria-pressed="true" lang="it" aria-label="IT – Italiano" data-en-aria-label="IT – Italian">IT</button>
+        <button type="button" data-lang="en" aria-pressed="false" lang="en" aria-label="EN – Inglese" data-en-aria-label="EN – English">EN</button>
+      </div>
+    </div>
+  </div>
+</header>
+
+
+<main id="contenuto" tabindex="-1">
+
+<div class="container page-head narrow">
+  <section id="no-data" class="card" hidden><h1 style="font-size:1.6rem"><span data-en="No application to show">Nessuna candidatura da mostrare</span></h1><p><span data-en="No application has been submitted from this browser.">Non risulta una candidatura inviata da questo browser.</span></p><a class="btn" href="proponi.html"><span data-en="Go to “Propose a project”">Vai a «Proponi un progetto»</span></a></section>
+  <div id="sent" hidden>
+    <div class="success-box">
+      <div class="check-big"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>
+      <h1 style="font-size:1.8rem"><span data-en="Application received">Candidatura ricevuta</span></h1>
+      <p><span data-en="Thank you">Grazie</span> <strong id="s-nome"></strong>. <span data-en="We received the application for the project">Abbiamo ricevuto la candidatura del progetto</span> <em id="s-titolo"></em>.</p>
+      <p style="margin-bottom:8px"><span data-en="Your application code">Il tuo codice di candidatura</span></p>
+      <span class="code" id="s-code"></span>
+      <p class="small muted" style="margin:16px 0 0"><span data-en="We sent a confirmation to">Ti abbiamo inviato una conferma a</span> <strong id="s-email"></strong>.</p>
+    </div>
+    <h2 style="margin-top:48px"><span data-en="What happens next">Cosa succede adesso</span></h2>
+    <ol class="phases">
+      <li class="done"><span class="dot" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span class="label"><span data-en="Application received">Candidatura ricevuta</span><span class="when" id="s-when"></span></span></li>
+      <li class="current"><span class="dot" aria-hidden="true">2</span><span class="label"><span data-en="University committee review">Valutazione del comitato di ateneo</span><span class="when"><span data-en="Reply by email by 28 February 2027">Risposta via email entro il 28 febbraio 2027</span></span></span></li>
+      <li><span class="dot" aria-hidden="true">3</span><span class="label"><span data-en="Preparing the fundraiser">Preparazione della raccolta</span><span class="when"><span data-en="March – June 2027, with our support">Marzo – giugno 2027, con il nostro supporto</span></span></span></li>
+      <li><span class="dot" aria-hidden="true">4</span><span class="label"><span data-en="Fundraising">Raccolta fondi</span><span class="when"><span data-en="15 September – 15 December 2027">15 settembre – 15 dicembre 2027</span></span></span></li>
+    </ol>
+    <div class="card soft"><h3><span data-en="In the meantime">Nel frattempo</span></h3><ul style="margin:0"><li><span data-en="Prepare images and a short video: use the &lt;a href=&quot;proponi.html#materiali&quot;&gt;materials checklist&lt;/a&gt;.">Prepara immagini e un breve video: usa la <a href="proponi.html#materiali">checklist dei materiali</a>.</span></li><li><span data-en="Need to change something? Write from &lt;a href=&quot;contatti.html&quot;&gt;Contact&lt;/a&gt; quoting the code.">Hai bisogno di modificare qualcosa? Scrivi dai <a href="contatti.html">Contatti</a> indicando il codice.</span></li></ul></div>
+    <div class="actions"><a class="btn" href="proponi.html"><span data-en="Back to “Propose a project”">Torna a «Proponi un progetto»</span></a><a class="btn btn-secondary" href="campagne.html"><span data-en="See open projects">Guarda i progetti in corso</span></a><button type="button" class="btn btn-ghost" data-print><span data-en="Print the summary">Stampa il riepilogo</span></button></div>
+  </div>
+</div>
+</main>
+<footer class="site">
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <h2 class="foot-name">Funds TOgether</h2>
+        <p><span data-en="Crowdfunding for research at the University of Turin: pick a project, support it, follow the results.">Il crowdfunding per la ricerca dell'Università di Torino: scegli un progetto, sostienilo, segui i risultati.</span></p>
+      </div>
+      <div>
+        <h2><span data-en="Support">Sostenere</span></h2>
+        <ul>
+          <li><a href="campagne.html"><span data-en="Projects">Progetti</span></a></li>
+          <li><a href="come-funziona.html#sostenere"><span data-en="How to support">Come sostenere</span></a></li>
+          <li><a href="regole.html"><span data-en="Rules and conditions">Regole e condizioni</span></a></li>
+          <li><a href="i-miei-sostegni.html"><span data-en="My pledges">I miei sostegni</span></a></li>
+        </ul>
+      </div>
+      <div>
+        <h2><span data-en="For researchers">Per i ricercatori</span></h2>
+        <ul>
+          <li><a href="proponi.html"><span data-en="Propose a project">Proponi un progetto</span></a></li>
+          <li><a href="candidatura.html"><span data-en="Application">Candidatura</span></a></li>
+          <li><a href="come-funziona.html#proporre"><span data-en="How to take part">Come si partecipa</span></a></li>
+        </ul>
+      </div>
+      <div>
+        <h2><span data-en="Help">Aiuto</span></h2>
+        <ul>
+          <li><a href="faq.html"><span data-en="FAQ">Domande frequenti</span></a></li>
+          <li><a href="contatti.html"><span data-en="Contact">Contatti</span></a></li>
+          <li><a href="iniziativa.html"><span data-en="The initiative">L'iniziativa</span></a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</footer>
+<div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="sheet-t">
+  <div class="sheet-backdrop" data-sheet-close></div>
+  <div class="sheet-panel">
+    <div class="sheet-head"><h2 id="sheet-t">Menu</h2><div class="lang" role="group" aria-label="Lingua" data-en-aria-label="Language">
+        <button type="button" data-lang="it" aria-pressed="true" lang="it" aria-label="IT – Italiano" data-en-aria-label="IT – Italian">IT</button>
+        <button type="button" data-lang="en" aria-pressed="false" lang="en" aria-label="EN – Inglese" data-en-aria-label="EN – English">EN</button>
+      </div><button type="button" class="sheet-close" data-sheet-close aria-label="Chiudi il menu" data-en-aria-label="Close the menu"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+    <nav aria-label="Menu completo" data-en-aria-label="Full menu"><div class="sheet-group" style="--i:0"><h3><span data-en="Support">Sostenere</span></h3><ul><li><a href="campagne.html"><span data-en="Projects">Progetti</span></a></li><li><a href="come-funziona.html"><span data-en="How it works">Come funziona</span></a></li><li><a href="i-miei-sostegni.html"><span data-en="My pledges">I miei sostegni</span></a></li></ul></div><div class="sheet-group" style="--i:1"><h3><span data-en="Propose a project">Proporre un progetto</span></h3><ul><li><a href="proponi.html"><span data-en="Requirements, dates and costs">Requisiti, date e costi</span></a></li><li><a href="candidatura.html"><span data-en="Start the application">Avvia la candidatura</span></a></li></ul></div><div class="sheet-group" style="--i:2"><h3><span data-en="Information">Informazioni</span></h3><ul><li><a href="iniziativa.html"><span data-en="The initiative">L'iniziativa</span></a></li><li><a href="faq.html"><span data-en="Help and FAQ">Aiuto e domande frequenti</span></a></li><li><a href="regole.html"><span data-en="Rules and conditions">Regole e condizioni</span></a></li><li><a href="contatti.html"><span data-en="Contact">Contatti</span></a></li></ul></div></nav>
+  </div>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="assets/data.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>

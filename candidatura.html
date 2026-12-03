@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="color-scheme" content="light">
+<title>Candidatura · Funds TOgether</title>
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<script>document.documentElement.classList.add("js")</script>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="candidatura" data-title-en="Application · Funds TOgether">
+<div class="page-veil" aria-hidden="true"><span class="veil-brand"><span class="veil-mark"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-4.6-9.2-9.1C1.3 8.7 3 5.5 6.2 5.1c1.9-.2 3.6.7 4.6 2.2l1.2 1.6 1.2-1.6c1-1.5 2.7-2.4 4.6-2.2 3.2.4 4.9 3.6 3.4 6.8C19 16.4 12 21 12 21z"/></svg></span><span class="veil-name">Funds TOgether</span></span></div>
+<a class="skip-link" href="#contenuto"><span data-en="Skip to content">Salta al contenuto</span></a>
+<header class="site" id="site-header">
+  <div class="container hbar">
+    <a class="brand" href="index.html" aria-label="Funds TOgether, vai alla home" data-en-aria-label="Funds TOgether, go to home">
+      <span class="brand-mark" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-4.6-9.2-9.1C1.3 8.7 3 5.5 6.2 5.1c1.9-.2 3.6.7 4.6 2.2l1.2 1.6 1.2-1.6c1-1.5 2.7-2.4 4.6-2.2 3.2.4 4.9 3.6 3.4 6.8C19 16.4 12 21 12 21z"/></svg></span>
+      <span class="brand-name">Funds TOgether</span>
+    </a>
+    <nav class="nav-desktop" aria-label="Navigazione principale" data-en-aria-label="Main navigation"><a href="campagne.html"><span data-en="Projects">Progetti</span></a><a href="iniziativa.html"><span data-en="The initiative">L'iniziativa</span></a><a href="come-funziona.html"><span data-en="How it works">Come funziona</span></a><a href="proponi.html" aria-current="page"><span data-en="Propose a project">Proponi un progetto</span></a><a href="faq.html"><span data-en="Help">Aiuto</span></a></nav>
+    <div class="hutil">
+      <button type="button" class="menu-btn" id="more-btn" aria-haspopup="dialog" aria-expanded="false" aria-controls="sheet"><svg class="burger" width="20" height="20" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path class="b1" d="M3 5h14"/><path class="b2" d="M3 10h14"/><path class="b3" d="M3 15h14"/></svg><span><span data-en="Menu">Menu</span></span></button>
+      <a class="my" href="i-miei-sostegni.html"><span data-en="My pledges">I miei sostegni</span></a>
+      <div class="lang" role="group" aria-label="Lingua" data-en-aria-label="Language">
+        <button type="button" data-lang="it" aria-pressed="true" lang="it" aria-label="IT – Italiano" data-en-aria-label="IT – Italian">IT</button>
+        <button type="button" data-lang="en" aria-pressed="false" lang="en" aria-label="EN – Inglese" data-en-aria-label="EN – English">EN</button>
+      </div>
+    </div>
+  </div>
+</header>
+
+
+<main id="contenuto" tabindex="-1">
+
+<nav class="breadcrumb container" aria-label="Percorso" data-en-aria-label="Breadcrumb"><ol><li><a href="index.html"><span data-en="Home">Home</span></a></li><li><a href="proponi.html"><span data-en="Propose a project">Proponi un progetto</span></a></li><li aria-current="page"><span data-en="Application">Candidatura</span></li></ol></nav>
+<div class="container page-head">
+  <h1><span data-en="Application">Candidatura</span></h1>
+  <p class="lead"><span data-en="Fill in the form: it takes about 10 minutes. The draft saves itself in this browser, so you can stop and resume.">Compila il modulo: ci vogliono circa 10 minuti. La bozza si salva da sola in questo browser, quindi puoi interrompere e riprendere.</span></p>
+  <p class="draft-status" id="draft-status" role="status" aria-live="polite"><span data-en="No draft saved.">Nessuna bozza salvata.</span></p>
+</div>
+<div class="completion" id="completion"><div class="container narrow"><div class="comp-bar" aria-hidden="true"><span id="comp-fill"></span></div><p role="status" aria-live="polite"><strong id="comp-n">0</strong> <span data-en="of">di</span> <span id="comp-t">13</span> <span data-en="required items completed">richieste compilate</span><span class="comp-draft" id="comp-draft" aria-hidden="true"></span></p></div></div>
+<div class="container">
+  <form id="form-candidatura" novalidate>
+    <div class="error-summary" id="error-summary" role="alert" tabindex="-1" hidden><h2><span data-en="Please check these points">Controlla questi punti</span></h2><ul></ul></div>
+    <p class="muted small"><span class="req" aria-hidden="true">*</span> = <span data-en="required">obbligatorio</span></p>
+
+    <fieldset class="card" style="margin-bottom:24px">
+      <legend><h2 style="margin:0"><span data-en="1. Who you are">1. Chi sei</span></h2></legend>
+      <div class="row-2">
+        <div class="field" id="f-nome"><label for="nome"><span data-en="First name">Nome</span> <span class="req" aria-hidden="true">*</span></label><input type="text" id="nome" name="nome" autocomplete="given-name" aria-describedby="err-nome"><span class="error-msg" id="err-nome"></span></div>
+        <div class="field" id="f-cognome"><label for="cognome"><span data-en="Last name">Cognome</span> <span class="req" aria-hidden="true">*</span></label><input type="text" id="cognome" name="cognome" autocomplete="family-name" aria-describedby="err-cognome"><span class="error-msg" id="err-cognome"></span></div>
+      </div>
+      <div class="field" id="f-email"><label for="email"><span data-en="Institutional email">Email istituzionale</span> <span class="req" aria-hidden="true">*</span></label><input type="email" id="email" name="email" autocomplete="email" aria-describedby="h-email err-email"><span class="hint" id="h-email"><span data-en="Example: first.last@unito.it">Esempio: nome.cognome@unito.it</span></span><span class="error-msg" id="err-email"></span></div>
+      <div class="row-2">
+        <div class="field" id="f-dip"><label for="dip"><span data-en="Department">Dipartimento</span> <span class="req" aria-hidden="true">*</span></label><select id="dip" name="dip" aria-describedby="err-dip"><option value="" data-en="Choose…">Scegli…</option><option value="Scienze della Terra" data-en="Earth Sciences">Scienze della Terra</option><option value="Scienze Mediche" data-en="Medical Sciences">Scienze Mediche</option><option value="Scienze della Vita e Biologia dei Sistemi" data-en="Life Sciences and Systems Biology">Scienze della Vita e Biologia dei Sistemi</option><option value="Studi Umanistici" data-en="Humanities">Studi Umanistici</option><option value="Informatica" data-en="Computer Science">Informatica</option><option value="Fisica" data-en="Physics">Fisica</option><option value="Chimica" data-en="Chemistry">Chimica</option><option value="Scienze Agrarie, Forestali e Alimentari" data-en="Agricultural, Forest and Food Sciences">Scienze Agrarie, Forestali e Alimentari</option><option value="Altro dipartimento" data-en="Other department">Altro dipartimento</option></select><span class="error-msg" id="err-dip"></span></div>
+        <div class="field" id="f-ruolo"><label for="ruolo"><span data-en="Role">Ruolo</span> <span class="req" aria-hidden="true">*</span></label><select id="ruolo" name="ruolo" aria-describedby="err-ruolo"><option value="" data-en="Choose…">Scegli…</option><option value="Professore o professoressa" data-en="Professor">Professore o professoressa</option><option value="Ricercatore o ricercatrice" data-en="Researcher">Ricercatore o ricercatrice</option><option value="Assegnista di ricerca" data-en="Research fellow">Assegnista di ricerca</option><option value="Dottorando o dottoranda (con supervisore)" data-en="PhD student (with supervisor)">Dottorando o dottoranda (con supervisore)</option></select><span class="error-msg" id="err-ruolo"></span></div>
+      </div>
+    </fieldset>
+
+    <fieldset class="card" style="margin-bottom:24px">
+      <legend><h2 style="margin:0"><span data-en="2. The project">2. Il progetto</span></h2></legend>
+      <div class="field" id="f-titolo"><label for="titolo"><span data-en="Title">Titolo</span> <span class="req" aria-hidden="true">*</span></label><input type="text" id="titolo" name="titolo" maxlength="120" aria-describedby="h-titolo err-titolo"><span class="hint" id="h-titolo"><span data-en="Clear for non-specialists, maximum 120 characters.">Chiaro per chi non è del mestiere, massimo 120 caratteri.</span></span><span class="error-msg" id="err-titolo"></span></div>
+      <div class="field" id="f-tema"><label for="tema"><span data-en="Topic">Tema</span> <span class="req" aria-hidden="true">*</span></label><select id="tema" name="tema" aria-describedby="err-tema"><option value="" data-en="Choose…">Scegli…</option><option value="Ambiente" data-en="Environment">Ambiente</option><option value="Salute" data-en="Health">Salute</option><option value="Tecnologia" data-en="Technology">Tecnologia</option><option value="Cultura e società" data-en="Culture and society">Cultura e società</option><option value="Scienze dello spazio" data-en="Space science">Scienze dello spazio</option></select><span class="error-msg" id="err-tema"></span></div>
+      <div class="field" id="f-sintesi"><label for="sintesi"><span data-en="Summary for the public">Sintesi per il pubblico</span> <span class="req" aria-hidden="true">*</span></label><textarea id="sintesi" name="sintesi" aria-describedby="h-sintesi err-sintesi"></textarea><div class="char-count" id="sintesi-count" aria-live="polite">0 / 600</div><span class="hint" id="h-sintesi"><span data-en="What you will do, why it matters, what changes. At least 80 characters, maximum 600.">Che cosa farete, perché è importante, cosa cambia. Almeno 80 caratteri, massimo 600.</span></span><span class="error-msg" id="err-sintesi"></span></div>
+      <div class="row-2">
+        <div class="field" id="f-obiettivo"><label for="obiettivo"><span data-en="Fundraising goal">Obiettivo di raccolta</span> <span class="req" aria-hidden="true">*</span></label><div class="input-suffix"><input type="text" id="obiettivo" name="obiettivo" inputmode="numeric" aria-describedby="h-obiettivo err-obiettivo"></div><span class="hint" id="h-obiettivo"><span data-en="From €3,000 to €30,000.">Da 3.000 € a 30.000 €.</span></span><span class="error-msg" id="err-obiettivo"></span></div>
+        <fieldset class="field" id="f-durata"><legend class="label" style="font-weight:600;margin-bottom:8px"><span data-en="Fundraising duration">Durata della raccolta</span> <span class="req" aria-hidden="true">*</span></legend><div class="choice-grid cols3"><label class="choice" for="durata-1"><input id="durata-1" type="radio" name="durata" value="45"><span class="t"><span data-en="45 days">45 giorni</span></span></label><label class="choice" for="durata-2"><input id="durata-2" type="radio" name="durata" value="60"><span class="t"><span data-en="60 days">60 giorni</span></span></label><label class="choice" for="durata-3"><input id="durata-3" type="radio" name="durata" value="90"><span class="t"><span data-en="90 days">90 giorni</span></span></label></div><span class="error-msg" id="err-durata"></span></fieldset>
+      </div>
+    </fieldset>
+
+    <fieldset class="card" style="margin-bottom:24px">
+      <legend><h2 style="margin:0"><span data-en="3. Budget by item">3. Budget per voci</span></h2></legend>
+      <p class="muted"><span data-en="The total of the items must equal the goal. Add all the items you need.">La somma delle voci deve essere uguale all'obiettivo. Aggiungi tutte le voci che servono.</span></p>
+      <div id="budget-rows"></div>
+      <div class="budget-sum" id="budget-sum" role="status" aria-live="polite"><span><span data-en="Items total">Totale voci</span></span><span id="budget-total">0 €</span></div>
+      <span class="error-msg" id="err-budget" style="display:none"></span>
+      <p style="margin:16px 0 0"><button type="button" class="btn btn-secondary" id="budget-add"><span data-en="+ Add an item">+ Aggiungi una voce</span></button></p>
+    </fieldset>
+
+    <fieldset class="card" style="margin-bottom:24px">
+      <legend><h2 style="margin:0"><span data-en="4. Materials and consents">4. Materiali e consensi</span></h2></legend>
+      <p class="muted"><span data-en="Which materials do you already have? (you can send them later)">Che materiali hai già? (puoi inviarli dopo)</span></p>
+      <div class="checklist" style="margin-bottom:24px">
+        <label for="mat-immagini"><input id="mat-immagini" type="checkbox" name="mat" value="immagini"><span><span data-en="Project images">Immagini del progetto</span></span></label>
+        <label for="mat-video"><input id="mat-video" type="checkbox" name="mat" value="video"><span><span data-en="Short video">Breve video</span></span></label>
+        <label for="mat-profilo"><input id="mat-profilo" type="checkbox" name="mat" value="profilo"><span><span data-en="Research group profile">Profilo del gruppo di ricerca</span></span></label>
+      </div>
+      <div class="field" id="f-dir"><label class="check" for="dir"><input type="checkbox" id="dir" name="dir" aria-describedby="err-dir"><span><span data-en="The head of department is informed of the application.">Il direttore o la direttrice del dipartimento è informato della candidatura.</span> <span class="req" aria-hidden="true">*</span></span></label><span class="error-msg" id="err-dir"></span></div>
+      <div class="field" id="f-regole"><label class="check" for="regole"><input type="checkbox" id="regole" name="regole" aria-describedby="err-regole"><span><span data-en="I have read the &lt;a href=&quot;regole.html&quot;&gt;rules and conditions&lt;/a&gt; and commit to publishing updates and a final report.">Ho letto le <a href="regole.html">regole e condizioni</a> e mi impegno a pubblicare aggiornamenti e un rapporto finale.</span> <span class="req" aria-hidden="true">*</span></span></label><span class="error-msg" id="err-regole"></span></div>
+    </fieldset>
+
+    <div class="actions">
+      <button type="submit" class="btn btn-lg"><span data-en="Submit the application">Invia la candidatura</span></button>
+      <button type="button" class="btn btn-secondary" id="save-draft"><span data-en="Save draft">Salva la bozza</span></button>
+      <a class="btn btn-ghost" href="proponi.html"><span data-en="Cancel and go back to “Propose a project”">Annulla e torna a «Proponi un progetto»</span></a>
+    </div>
+    <p class="draft-near" id="draft-near" role="status" aria-live="polite"></p>
+    <div class="draft-resume">
+      <p class="small muted" style="margin:0"><span data-en="The draft stays saved in this browser. To finish it from another computer, send yourself the link.">La bozza resta salvata in questo browser. Per finirla da un altro computer, inviati il link.</span></p>
+      <button type="button" class="btn btn-ghost" id="send-draft"><span data-en="Email me the link to the draft">Inviami il link della bozza</span></button>
+    </div>
+  </form>
+</div>
+</main>
+<footer class="site">
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <h2 class="foot-name">Funds TOgether</h2>
+        <p><span data-en="Crowdfunding for research at the University of Turin: pick a project, support it, follow the results.">Il crowdfunding per la ricerca dell'Università di Torino: scegli un progetto, sostienilo, segui i risultati.</span></p>
+      </div>
+      <div>
+        <h2><span data-en="Support">Sostenere</span></h2>
+        <ul>
+          <li><a href="campagne.html"><span data-en="Projects">Progetti</span></a></li>
+          <li><a href="come-funziona.html#sostenere"><span data-en="How to support">Come sostenere</span></a></li>
+          <li><a href="regole.html"><span data-en="Rules and conditions">Regole e condizioni</span></a></li>
+          <li><a href="i-miei-sostegni.html"><span data-en="My pledges">I miei sostegni</span></a></li>
+        </ul>
+      </div>
+      <div>
+        <h2><span data-en="For researchers">Per i ricercatori</span></h2>
+        <ul>
+          <li><a href="proponi.html"><span data-en="Propose a project">Proponi un progetto</span></a></li>
+          <li><a href="candidatura.html"><span data-en="Application">Candidatura</span></a></li>
+          <li><a href="come-funziona.html#proporre"><span data-en="How to take part">Come si partecipa</span></a></li>
+        </ul>
+      </div>
+      <div>
+        <h2><span data-en="Help">Aiuto</span></h2>
+        <ul>
+          <li><a href="faq.html"><span data-en="FAQ">Domande frequenti</span></a></li>
+          <li><a href="contatti.html"><span data-en="Contact">Contatti</span></a></li>
+          <li><a href="iniziativa.html"><span data-en="The initiative">L'iniziativa</span></a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</footer>
+<div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="sheet-t">
+  <div class="sheet-backdrop" data-sheet-close></div>
+  <div class="sheet-panel">
+    <div class="sheet-head"><h2 id="sheet-t">Menu</h2><div class="lang" role="group" aria-label="Lingua" data-en-aria-label="Language">
+        <button type="button" data-lang="it" aria-pressed="true" lang="it" aria-label="IT – Italiano" data-en-aria-label="IT – Italian">IT</button>
+        <button type="button" data-lang="en" aria-pressed="false" lang="en" aria-label="EN – Inglese" data-en-aria-label="EN – English">EN</button>
+      </div><button type="button" class="sheet-close" data-sheet-close aria-label="Chiudi il menu" data-en-aria-label="Close the menu"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+    <nav aria-label="Menu completo" data-en-aria-label="Full menu"><div class="sheet-group" style="--i:0"><h3><span data-en="Support">Sostenere</span></h3><ul><li><a href="campagne.html"><span data-en="Projects">Progetti</span></a></li><li><a href="come-funziona.html"><span data-en="How it works">Come funziona</span></a></li><li><a href="i-miei-sostegni.html"><span data-en="My pledges">I miei sostegni</span></a></li></ul></div><div class="sheet-group" style="--i:1"><h3><span data-en="Propose a project">Proporre un progetto</span></h3><ul><li><a href="proponi.html"><span data-en="Requirements, dates and costs">Requisiti, date e costi</span></a></li><li><a href="candidatura.html" aria-current="page"><span data-en="Start the application">Avvia la candidatura</span></a></li></ul></div><div class="sheet-group" style="--i:2"><h3><span data-en="Information">Informazioni</span></h3><ul><li><a href="iniziativa.html"><span data-en="The initiative">L'iniziativa</span></a></li><li><a href="faq.html"><span data-en="Help and FAQ">Aiuto e domande frequenti</span></a></li><li><a href="regole.html"><span data-en="Rules and conditions">Regole e condizioni</span></a></li><li><a href="contatti.html"><span data-en="Contact">Contatti</span></a></li></ul></div></nav>
+  </div>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="assets/data.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>

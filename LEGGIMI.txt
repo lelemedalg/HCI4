@@ -1,0 +1,61 @@
+FUNDS TOGETHER - PROTOTIPO (Assignment 4, HCI 2026/2027, Gruppo DB)
+Emanuele Marino, Alessio Gelain, Simone Di Pace, Michele Trocchio
+
+Versione online: https://lelemedalg.github.io/HCI4/ (versione precedente, provata nel test: https://lelemedalg.github.io/HCI3/)
+
+COME AVVIARE
+1. Decomprimere l'archivio.
+2. Aprire il file  index.html con un browser. Consigliati Chrome o Edge.
+   Non serve nessun server, nessuna installazione e nessuna connessione: funziona sul client.
+
+NOTE
+- Prototipo di usabilita': tutti i progetti, i proponenti e le cifre sono inventati. Nessun pagamento reale.
+- Metodi di pagamento, commissioni e importi minimo e massimo sono valori di esempio. Dal Funds TOgether reale
+  vengono solo la regola "tutto o niente" e il cofinanziamento dell'Universita' (fino a 10.000 euro).
+- Data di riferimento: 28 ottobre 2026 (fissa, cosi' i "giorni che mancano" non cambiano).
+- Pagamento con carta di prova: 4242 4242 4242 4242, scadenza 12/30, CVC 123.
+- "I miei sostegni": pulsante "Carica i sostegni di esempio" oppure codice FT-2026-0412.
+- Lingua: selettore IT | EN in alto a destra (su mobile dentro "Menu"). Tutte le pagine sono disponibili in italiano e in inglese.
+- Versione desktop (oltre 860 px) e versione mobile (sotto 860 px, ad esempio 390 px): per provarla ridurre la finestra
+  o usare gli strumenti per sviluppatori di Chrome (vista dispositivo). Su mobile la navigazione e' nel pulsante "Menu" in alto.
+- Se il sistema ha "riduci animazioni" attivo, il prototipo mostra solo dissolvenze e spostamenti brevi.
+- Lo stato (lingua, bozze, sostegni) resta nel browser. In Firefox da file locale puo' non persistere tra pagine: usare Chrome o Edge.
+
+STRUTTURA
+index.html                 pagina iniziale
+campagne.html              elenco progetti con ricerca, filtri e confronto
+progetto-*.html            schede progetto (6 in corso, 2 concluse)
+contributo.html -> pagamento.html -> conferma.html -> grazie.html   percorso di sostegno simulato
+come-funziona.html, regole.html, faq.html, iniziativa.html          informazioni
+proponi.html -> candidatura.html -> candidatura-inviata.html        percorso per chi propone
+i-miei-sostegni.html, contatti.html
+assets/                    style.css, app.js, data.js, favicon, fonts/, img/ (copertine dei progetti)
+
+CREDITI
+Carattere Montserrat (licenza SIL Open Font License), incluso in assets/fonts. Titoli in Helvetica (carattere di sistema).
+Le copertine dei progetti sono illustrazioni originali generate con IA (Nano Banana Pro), in assets/img; nessuna immagine di terzi.
+
+ASSIGNMENT 3 - CORREZIONI DI ACCESSIBILITA'
+Questa versione corregge i problemi emersi dalle verifiche automatiche (vedi resoconto PDF):
+- pulsanti lingua IT/EN: il nome accessibile ora contiene il testo visibile (WCAG 2.5.3);
+- footer: il nome "Funds TOgether" e' un titolo (h2) e non piu' un paragrafo;
+- HTML valido: popover "tutto o niente" (div dentro span) e sezioni senza titolo;
+- CSS: sostituita la proprieta' deprecata clip con clip-path nella classe .sr-only;
+- etichette di radio e checkbox: collegamento esplicito for/id su 5 pagine (e sui radio delle ricompense);
+- tabelle di iniziativa e regole: id e headers sulle celle;
+- paragrafi interamente in grassetto: <strong> sostituito da una classe CSS con lo stesso peso.
+L'aspetto grafico e il funzionamento non cambiano.
+
+ASSIGNMENT 4 - RE-DESIGN DOPO IL TEST DI USABILITA'
+Questa versione applica le modifiche emerse dal test con utenti (vedi relazione PDF, fase 4):
+- R1  lingua IT | EN visibile anche su telefono, accanto a "Menu" (sotto 430 px resta il pulsante dell'altra lingua);
+- R2  "Confronta" come pulsante riconoscibile ("Nel confronto" quando selezionato) e suggerimento sopra l'elenco;
+- R3  "I miei sostegni": modulo con il codice in cima, risultato subito sotto, riga "Addebito: non ancora effettuato";
+- R4  dati di esempio chiusi in fondo alla pagina e dichiarati "solo per provare il prototipo";
+- R5  candidatura: "Bozza salvata alle hh:mm" accanto ai pulsanti e nella barra fissa; "Inviami il link della bozza" (simulato);
+- R6  verifica dei requisiti: cinque domande, una per requisito; l'esito positivo indica la scadenza;
+- R7  sostegno, passo 1: tabella con commissione e importo al progetto per ogni metodo;
+- R8  ricompensa scelta in automatico dichiarata con una nota;
+- R9  "Cofinanziamento" diventa "L'Universita' raddoppia", con un esempio numerico;
+- R10 la scadenza della carta accetta anche MM/AAAA (12/2030).
+Le modifiche CSS sono in fondo a assets/style.css (blocco "ASSIGNMENT 4"); quelle JavaScript sono segnate con "A4" in assets/app.js.

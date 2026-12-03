@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="color-scheme" content="light">
+<title>Dati e pagamento · Funds TOgether</title>
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<script>document.documentElement.classList.add("js")</script>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="pagamento" data-title-en="Details and payment · Funds TOgether">
+<div class="page-veil" aria-hidden="true"><span class="veil-brand"><span class="veil-mark"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-4.6-9.2-9.1C1.3 8.7 3 5.5 6.2 5.1c1.9-.2 3.6.7 4.6 2.2l1.2 1.6 1.2-1.6c1-1.5 2.7-2.4 4.6-2.2 3.2.4 4.9 3.6 3.4 6.8C19 16.4 12 21 12 21z"/></svg></span><span class="veil-name">Funds TOgether</span></span></div>
+<a class="skip-link" href="#contenuto"><span data-en="Skip to content">Salta al contenuto</span></a>
+<header class="site" id="site-header">
+  <div class="container hbar">
+    <a class="brand" href="index.html" aria-label="Funds TOgether, vai alla home" data-en-aria-label="Funds TOgether, go to home">
+      <span class="brand-mark" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-4.6-9.2-9.1C1.3 8.7 3 5.5 6.2 5.1c1.9-.2 3.6.7 4.6 2.2l1.2 1.6 1.2-1.6c1-1.5 2.7-2.4 4.6-2.2 3.2.4 4.9 3.6 3.4 6.8C19 16.4 12 21 12 21z"/></svg></span>
+      <span class="brand-name">Funds TOgether</span>
+    </a>
+    <nav class="nav-desktop" aria-label="Navigazione principale" data-en-aria-label="Main navigation"><a href="campagne.html" aria-current="page"><span data-en="Projects">Progetti</span></a><a href="iniziativa.html"><span data-en="The initiative">L'iniziativa</span></a><a href="come-funziona.html"><span data-en="How it works">Come funziona</span></a><a href="proponi.html"><span data-en="Propose a project">Proponi un progetto</span></a><a href="faq.html"><span data-en="Help">Aiuto</span></a></nav>
+    <div class="hutil">
+      <button type="button" class="menu-btn" id="more-btn" aria-haspopup="dialog" aria-expanded="false" aria-controls="sheet"><svg class="burger" width="20" height="20" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path class="b1" d="M3 5h14"/><path class="b2" d="M3 10h14"/><path class="b3" d="M3 15h14"/></svg><span><span data-en="Menu">Menu</span></span></button>
+      <a class="my" href="i-miei-sostegni.html"><span data-en="My pledges">I miei sostegni</span></a>
+      <div class="lang" role="group" aria-label="Lingua" data-en-aria-label="Language">
+        <button type="button" data-lang="it" aria-pressed="true" lang="it" aria-label="IT – Italiano" data-en-aria-label="IT – Italian">IT</button>
+        <button type="button" data-lang="en" aria-pressed="false" lang="en" aria-label="EN – Inglese" data-en-aria-label="EN – English">EN</button>
+      </div>
+    </div>
+  </div>
+</header>
+
+
+<main id="contenuto" tabindex="-1">
+
+<nav class="breadcrumb container" aria-label="Percorso" data-en-aria-label="Breadcrumb"><ol><li><a href="index.html"><span data-en="Home">Home</span></a></li><li><a href="campagne.html"><span data-en="Projects">Progetti</span></a></li><li aria-current="page"><span data-en="Support a project">Sostieni un progetto</span></li></ol></nav>
+<div class="container page-head">
+  <h1><span data-en="Details and payment">Dati e pagamento</span></h1>
+  <ol class="stepper" aria-label="Passi del sostegno" data-en-aria-label="Pledge steps"><li class="done"><span data-en="Pledge">Contributo</span><span class="sr-only"> (<span data-en="completed">completato</span>)</span></li><li class="current" aria-current="step"><span data-en="Details and payment">Dati e pagamento</span></li><li class=""><span data-en="Review and confirm">Verifica e conferma</span></li></ol>
+</div>
+<div class="container layout-aside layout-summary">
+  <div>
+    <section id="no-checkout" class="card" hidden>
+      <h2><span data-en="Your pledge has not been chosen yet">Manca la scelta del contributo</span></h2>
+      <p><span data-en="To continue, first choose a project and an amount.">Per continuare scegli prima progetto e importo.</span></p>
+      <a class="btn" href="contributo.html"><span data-en="Go to step 1">Vai al passo 1</span></a>
+    </section>
+    <form id="form-pagamento" novalidate hidden>
+      <div class="error-summary" id="error-summary" role="alert" tabindex="-1" hidden><h2><span data-en="Please check these points">Controlla questi punti</span></h2><ul></ul></div>
+      <p class="card soft" style="padding:14px 18px" id="mini-summary"></p>
+
+      <fieldset>
+        <legend><h2 style="margin:0"><span data-en="Your details">I tuoi dati</span></h2></legend>
+        <p class="muted small"><span data-en="No account needed. We use these details only for the receipt.">Non serve creare un account. Usiamo questi dati solo per la ricevuta.</span> <span class="req">*</span> <span data-en="= required">= obbligatorio</span></p>
+        <div class="row-2">
+          <div class="field" id="f-nome"><label for="nome"><span data-en="First name">Nome</span> <span class="req" aria-hidden="true">*</span></label><input type="text" id="nome" name="nome" autocomplete="given-name" required aria-describedby="err-nome"><span class="error-msg" id="err-nome"></span></div>
+          <div class="field" id="f-cognome"><label for="cognome"><span data-en="Last name">Cognome</span> <span class="req" aria-hidden="true">*</span></label><input type="text" id="cognome" name="cognome" autocomplete="family-name" required aria-describedby="err-cognome"><span class="error-msg" id="err-cognome"></span></div>
+        </div>
+        <div class="field" id="f-email"><label for="email"><span data-en="Email for the receipt">Email per la ricevuta</span> <span class="req" aria-hidden="true">*</span></label><input type="email" id="email" name="email" autocomplete="email" required aria-describedby="h-email err-email"><span class="hint" id="h-email"><span data-en="Example: name@example.com">Esempio: nome@esempio.it</span></span><span class="error-msg" id="err-email"></span></div>
+      </fieldset>
+
+      <fieldset id="f-metodo">
+        <legend><h2 style="margin:0"><span data-en="Payment method">Metodo di pagamento</span></h2></legend>
+        <p class="muted small" id="metodo-help"><span data-en="Amounts in euros. The fee depends on the method and is deducted from your pledge.">Importi in euro. La commissione cambia in base al metodo e viene detratta dal tuo sostegno.</span></p>
+        <div class="choice-grid" id="metodi">
+          <label class="choice" for="metodo-carta"><input id="metodo-carta" type="radio" name="metodo" value="carta" checked><span><span class="t"><span data-en="Credit or debit card">Carta di credito o debito</span></span><span class="d"><span data-en="Visa, Mastercard, also foreign cards">Visa, Mastercard, anche carte estere</span></span></span><span class="fee" data-fee="carta"></span></label><label class="choice" for="metodo-paypal"><input id="metodo-paypal" type="radio" name="metodo" value="paypal"><span><span class="t"><span data-en="PayPal">PayPal</span></span><span class="d"><span data-en="With your PayPal account">Con il tuo conto PayPal</span></span></span><span class="fee" data-fee="paypal"></span></label><label class="choice" for="metodo-satispay"><input id="metodo-satispay" type="radio" name="metodo" value="satispay"><span><span class="t"><span data-en="Satispay">Satispay</span></span><span class="d"><span data-en="With the Satispay app">Con l'app Satispay</span></span></span><span class="fee" data-fee="satispay"></span></label>
+        </div>
+        <div class="card soft" id="hint-fee" hidden style="margin-top:10px"></div>
+      </fieldset>
+
+      <fieldset id="card-fields">
+        <legend><h3 style="margin:0"><span data-en="Card details">Dati della carta</span></h3></legend>
+        <p class="small muted"><span data-en="Test card, no real charge: use 4242 4242 4242 4242, a future expiry (e.g. 12/30) and CVC 123.">Carta di prova, nessun addebito reale: usa 4242 4242 4242 4242, una scadenza futura (es. 12/30) e CVC 123.</span></p>
+        <div class="field" id="f-numero"><label for="numero"><span data-en="Card number">Numero della carta</span> <span class="req" aria-hidden="true">*</span></label><input type="text" id="numero" name="numero" inputmode="numeric" autocomplete="cc-number" aria-describedby="err-numero"><span class="error-msg" id="err-numero"></span></div>
+        <div class="row-2">
+          <div class="field" id="f-scad"><label for="scad"><span data-en="Expiry (MM/YY)">Scadenza (MM/AA)</span> <span class="req" aria-hidden="true">*</span></label><input type="text" id="scad" name="scad" inputmode="numeric" autocomplete="cc-exp" placeholder="MM/AA" aria-describedby="err-scad"><span class="error-msg" id="err-scad"></span></div>
+          <div class="field" id="f-cvc"><label for="cvc">CVC <span class="req" aria-hidden="true">*</span></label><input type="text" id="cvc" name="cvc" inputmode="numeric" autocomplete="cc-csc" aria-describedby="err-cvc"><span class="error-msg" id="err-cvc"></span></div>
+        </div>
+      </fieldset>
+      <p class="card soft" id="alt-note" hidden></p>
+
+      <div class="field" id="f-consenso">
+        <label class="check" for="consenso"><input type="checkbox" id="consenso" name="consenso" required aria-describedby="err-consenso"><span><span data-en="I have read the">Ho letto le</span> <a href="regole.html"><span data-en="rules and conditions">regole e condizioni</span></a> <span data-en="and understand that my pledge will be charged only if the project reaches its goal.">e capisco che il sostegno verrà addebitato solo se il progetto raggiunge l'obiettivo.</span> <span class="req" aria-hidden="true">*</span></span></label>
+        <span class="error-msg" id="err-consenso"></span>
+      </div>
+
+      <div class="actions sticky-actions">
+        <a class="btn btn-secondary" id="back-link" href="contributo.html">← <span data-en="Back">Indietro</span></a>
+        <button type="submit" class="btn btn-lg"><span data-en="Continue: review">Continua: verifica</span> <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+      </div>
+      <p class="small muted" style="margin-top:12px"><span data-en="Your data stays saved if you go back or open the rules.">I dati restano salvati se torni indietro o apri le regole.</span></p>
+    </form>
+  </div>
+  <aside class="sticky">
+  <div class="summary-card" id="side-summary" aria-live="polite">
+    <h2><span data-en="Your pledge">Il tuo sostegno</span></h2>
+    <p id="sum-title" style="font-weight:650;margin-bottom:6px"></p>
+    <p class="small muted" id="sum-state" style="margin-bottom:12px"></p>
+    <dl class="summary-list" id="sum-list"></dl>
+    <p class="small" style="margin:12px 0 0"><a id="edit-pledge" href="contributo.html"><span data-en="Edit amount or reward">Modifica importo o ricompensa</span></a></p>
+    <p class="small muted" style="margin:14px 0 0"><span data-en="Every project has a goal and a deadline. If the goal is reached by the deadline, all pledges are charged and the project receives the funds. If it is not reached, you are not charged anything.">Ogni progetto ha un obiettivo e una scadenza. Se entro la scadenza l'obiettivo viene raggiunto, i sostegni vengono addebitati e il progetto riceve i fondi. Se non viene raggiunto, non ti viene addebitato nulla.</span></p>
+  </div>
+</aside>
+</div>
+</main>
+<footer class="site">
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <h2 class="foot-name">Funds TOgether</h2>
+        <p><span data-en="Crowdfunding for research at the University of Turin: pick a project, support it, follow the results.">Il crowdfunding per la ricerca dell'Università di Torino: scegli un progetto, sostienilo, segui i risultati.</span></p>
+      </div>
+      <div>
+        <h2><span data-en="Support">Sostenere</span></h2>
+        <ul>
+          <li><a href="campagne.html"><span data-en="Projects">Progetti</span></a></li>
+          <li><a href="come-funziona.html#sostenere"><span data-en="How to support">Come sostenere</span></a></li>
+          <li><a href="regole.html"><span data-en="Rules and conditions">Regole e condizioni</span></a></li>
+          <li><a href="i-miei-sostegni.html"><span data-en="My pledges">I miei sostegni</span></a></li>
+        </ul>
+      </div>
+      <div>
+        <h2><span data-en="For researchers">Per i ricercatori</span></h2>
+        <ul>
+          <li><a href="proponi.html"><span data-en="Propose a project">Proponi un progetto</span></a></li>
+          <li><a href="candidatura.html"><span data-en="Application">Candidatura</span></a></li>
+          <li><a href="come-funziona.html#proporre"><span data-en="How to take part">Come si partecipa</span></a></li>
+        </ul>
+      </div>
+      <div>
+        <h2><span data-en="Help">Aiuto</span></h2>
+        <ul>
+          <li><a href="faq.html"><span data-en="FAQ">Domande frequenti</span></a></li>
+          <li><a href="contatti.html"><span data-en="Contact">Contatti</span></a></li>
+          <li><a href="iniziativa.html"><span data-en="The initiative">L'iniziativa</span></a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</footer>
+<div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="sheet-t">
+  <div class="sheet-backdrop" data-sheet-close></div>
+  <div class="sheet-panel">
+    <div class="sheet-head"><h2 id="sheet-t">Menu</h2><div class="lang" role="group" aria-label="Lingua" data-en-aria-label="Language">
+        <button type="button" data-lang="it" aria-pressed="true" lang="it" aria-label="IT – Italiano" data-en-aria-label="IT – Italian">IT</button>
+        <button type="button" data-lang="en" aria-pressed="false" lang="en" aria-label="EN – Inglese" data-en-aria-label="EN – English">EN</button>
+      </div><button type="button" class="sheet-close" data-sheet-close aria-label="Chiudi il menu" data-en-aria-label="Close the menu"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+    <nav aria-label="Menu completo" data-en-aria-label="Full menu"><div class="sheet-group" style="--i:0"><h3><span data-en="Support">Sostenere</span></h3><ul><li><a href="campagne.html"><span data-en="Projects">Progetti</span></a></li><li><a href="come-funziona.html"><span data-en="How it works">Come funziona</span></a></li><li><a href="i-miei-sostegni.html"><span data-en="My pledges">I miei sostegni</span></a></li></ul></div><div class="sheet-group" style="--i:1"><h3><span data-en="Propose a project">Proporre un progetto</span></h3><ul><li><a href="proponi.html"><span data-en="Requirements, dates and costs">Requisiti, date e costi</span></a></li><li><a href="candidatura.html"><span data-en="Start the application">Avvia la candidatura</span></a></li></ul></div><div class="sheet-group" style="--i:2"><h3><span data-en="Information">Informazioni</span></h3><ul><li><a href="iniziativa.html"><span data-en="The initiative">L'iniziativa</span></a></li><li><a href="faq.html"><span data-en="Help and FAQ">Aiuto e domande frequenti</span></a></li><li><a href="regole.html"><span data-en="Rules and conditions">Regole e condizioni</span></a></li><li><a href="contatti.html"><span data-en="Contact">Contatti</span></a></li></ul></div></nav>
+  </div>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="assets/data.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
